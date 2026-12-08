@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: purchasing-test-backend
+endpoints:
+- name: default-endpoint
+  displayName: Default Endpoint
+  port: 8081
+  type: HTTP
+  basePath: /
+  visibility:
+  - external
