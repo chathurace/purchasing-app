@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: purchasing-docker-webapp
+endpoints:
+- name: web
+  displayName: Purchasing Web
+  port: 8080
+  type: HTTP
+  basePath: /
+  visibility:
+  - project
